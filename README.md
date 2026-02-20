@@ -1,4 +1,4 @@
-Mostafa Gomaa 👋
+👋 Mostafa Gomaa 
 Data Scientist | Data Analyst | Machine Learning Engineer
 
 📍 Open to opportunities in UAE (On-site / Remote)
